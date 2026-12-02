@@ -1,0 +1,76 @@
+plugins {
+    id 'com.android.application'
+}
+
+// 签名配置：仓库内不保存任何密钥。
+// 需要出正式包时，在仓库根目录新建 keystore.properties（已被 .gitignore 忽略），内容：
+//   storeFile=../tilianxing-release.jks
+//   storePassword=******
+//   keyAlias=tilianxing
+//   keyPassword=******
+// 没有该文件时，release 包会退回使用 debug 签名，方便直接试用。
+def keystoreProps = new Properties()
+def keystorePropsFile = rootProject.file('keystore.properties')
+if (keystorePropsFile.exists()) {
+    keystorePropsFile.withInputStream { keystoreProps.load(it) }
+}
+def hasReleaseKey = keystoreProps.containsKey('storeFile')
+
+android {
+    namespace 'com.tilianxing.quiz'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.tilianxing.quiz"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    if (hasReleaseKey) {
+        signingConfigs {
+            release {
+                storeFile file(keystoreProps['storeFile'])
+                storePassword keystoreProps['storePassword']
+                keyAlias keystoreProps['keyAlias']
+                keyPassword keystoreProps['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            // 调试包不额外签名，使用系统默认 debug key
+        }
+        release {
+            minifyEnabled false
+            if (hasReleaseKey) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+            all {
+                // Robolectric 运行时 android-all 依赖走国内镜像
+                systemProperty 'robolectric.dependency.repo.url', 'https://maven.aliyun.com/repository/public'
+                systemProperty 'robolectric.dependency.repo.id', 'aliyun'
+            }
+        }
+    }
+}
+
+dependencies {
+    // 零第三方依赖：全部使用 Android 官方框架 API
+    // junit / robolectric 仅用于本地 JVM 单元测试，不进入 APK
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.11.1'
+}

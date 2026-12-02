@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="tlPrimary" format="color" />
+    <attr name="tlBg" format="color" />
+    <attr name="tlSurface" format="color" />
+    <attr name="tlChipBg" format="color" />
+    <attr name="tlText" format="color" />
+    <attr name="tlTextSub" format="color" />
+    <attr name="tlDivider" format="color" />
+    <attr name="tlGreen" format="color" />
+    <attr name="tlGreenBg" format="color" />
+    <attr name="tlRed" format="color" />
+    <attr name="tlRedBg" format="color" />
+    <attr name="tlOrange" format="color" />
+    <attr name="tlOrangeBg" format="color" />
+    <attr name="tlPrimaryBg" format="color" />
+    <attr name="tlStroke" format="color" />
+    <attr name="tlOnPrimary" format="color" />
+</resources>

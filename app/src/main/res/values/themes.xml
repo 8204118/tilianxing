@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryLight</item>
+        <item name="android:colorPrimaryDark">@color/primaryDarkLight</item>
+        <item name="android:colorAccent">@color/primaryLight</item>
+        <item name="android:windowBackground">@color/bgLight</item>
+        <item name="android:colorBackground">@color/bgLight</item>
+        <item name="android:statusBarColor">@color/primaryDarkLight</item>
+        <item name="android:navigationBarColor">@color/bgLight</item>
+        <item name="android:textColorPrimary">@color/textLight</item>
+        <item name="android:textColorSecondary">@color/textSubLight</item>
+
+        <item name="tlPrimary">@color/primaryLight</item>
+        <item name="tlBg">@color/bgLight</item>
+        <item name="tlSurface">@color/surfaceLight</item>
+        <item name="tlChipBg">@color/chipBgLight</item>
+        <item name="tlText">@color/textLight</item>
+        <item name="tlTextSub">@color/textSubLight</item>
+        <item name="tlDivider">@color/dividerLight</item>
+        <item name="tlGreen">@color/greenLight</item>
+        <item name="tlGreenBg">@color/greenBgLight</item>
+        <item name="tlRed">@color/redLight</item>
+        <item name="tlRedBg">@color/redBgLight</item>
+        <item name="tlOrange">@color/orangeLight</item>
+        <item name="tlOrangeBg">@color/orangeBgLight</item>
+        <item name="tlPrimaryBg">@color/primaryBgLight</item>
+        <item name="tlStroke">@color/strokeLight</item>
+        <item name="tlOnPrimary">@color/white</item>
+    </style>
+
+    <style name="AppTheme.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryDark</item>
+        <item name="android:colorPrimaryDark">@color/statusBarDark</item>
+        <item name="android:colorAccent">@color/primaryDark</item>
+        <item name="android:windowBackground">@color/bgDark</item>
+        <item name="android:colorBackground">@color/bgDark</item>
+        <item name="android:statusBarColor">@color/statusBarDark</item>
+        <item name="android:navigationBarColor">@color/bgDark</item>
+        <item name="android:textColorPrimary">@color/textDark</item>
+        <item name="android:textColorSecondary">@color/textSubDark</item>
+
+        <item name="tlPrimary">@color/primaryDark</item>
+        <item name="tlBg">@color/bgDark</item>
+        <item name="tlSurface">@color/surfaceDark</item>
+        <item name="tlChipBg">@color/chipBgDark</item>
+        <item name="tlText">@color/textDark</item>
+        <item name="tlTextSub">@color/textSubDark</item>
+        <item name="tlDivider">@color/dividerDark</item>
+        <item name="tlGreen">@color/greenDark</item>
+        <item name="tlGreenBg">@color/greenBgDark</item>
+        <item name="tlRed">@color/redDark</item>
+        <item name="tlRedBg">@color/redBgDark</item>
+        <item name="tlOrange">@color/orangeDark</item>
+        <item name="tlOrangeBg">@color/orangeBgDark</item>
+        <item name="tlPrimaryBg">@color/primaryBgDark</item>
+        <item name="tlStroke">@color/strokeDark</item>
+        <item name="tlOnPrimary">#0E1116</item>
+    </style>
+
+    <!-- ================= 多主题配色（红 / 绿 / 橙 / 紫） ================= -->
+
+    <style name="AppTheme.Red.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryRedLight</item>
+        <item name="android:colorPrimaryDark">@color/statusRedLight</item>
+        <item name="android:colorAccent">@color/primaryRedLight</item>
+        <item name="android:windowBackground">@color/bgLight</item>
+        <item name="android:colorBackground">@color/bgLight</item>
+        <item name="android:statusBarColor">@color/statusRedLight</item>
+        <item name="android:navigationBarColor">@color/bgLight</item>
+        <item name="android:textColorPrimary">@color/textLight</item>
+        <item name="android:textColorSecondary">@color/textSubLight</item>
+
+        <item name="tlPrimary">@color/primaryRedLight</item>
+        <item name="tlBg">@color/bgLight</item>
+        <item name="tlSurface">@color/surfaceLight</item>
+        <item name="tlChipBg">@color/chipBgLight</item>
+        <item name="tlText">@color/textLight</item>
+        <item name="tlTextSub">@color/textSubLight</item>
+        <item name="tlDivider">@color/dividerLight</item>
+        <item name="tlGreen">@color/greenLight</item>
+        <item name="tlGreenBg">@color/greenBgLight</item>
+        <item name="tlRed">@color/redLight</item>
+        <item name="tlRedBg">@color/redBgLight</item>
+        <item name="tlOrange">@color/orangeLight</item>
+        <item name="tlOrangeBg">@color/orangeBgLight</item>
+        <item name="tlPrimaryBg">@color/primaryRedBgLight</item>
+        <item name="tlStroke">@color/strokeLight</item>
+        <item name="tlOnPrimary">@color/white</item>
+    </style>
+
+    <style name="AppTheme.Red.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryRedDark</item>
+        <item name="android:colorPrimaryDark">@color/statusRedDark</item>
+        <item name="android:colorAccent">@color/primaryRedDark</item>
+        <item name="android:windowBackground">@color/bgDark</item>
+        <item name="android:colorBackground">@color/bgDark</item>
+        <item name="android:statusBarColor">@color/statusRedDark</item>
+        <item name="android:navigationBarColor">@color/bgDark</item>
+        <item name="android:textColorPrimary">@color/textDark</item>
+        <item name="android:textColorSecondary">@color/textSubDark</item>
+
+        <item name="tlPrimary">@color/primaryRedDark</item>
+        <item name="tlBg">@color/bgDark</item>
+        <item name="tlSurface">@color/surfaceDark</item>
+        <item name="tlChipBg">@color/chipBgDark</item>
+        <item name="tlText">@color/textDark</item>
+        <item name="tlTextSub">@color/textSubDark</item>
+        <item name="tlDivider">@color/dividerDark</item>
+        <item name="tlGreen">@color/greenDark</item>
+        <item name="tlGreenBg">@color/greenBgDark</item>
+        <item name="tlRed">@color/redDark</item>
+        <item name="tlRedBg">@color/redBgDark</item>
+        <item name="tlOrange">@color/orangeDark</item>
+        <item name="tlOrangeBg">@color/orangeBgDark</item>
+        <item name="tlPrimaryBg">@color/primaryRedBgDark</item>
+        <item name="tlStroke">@color/strokeDark</item>
+        <item name="tlOnPrimary">#0E1116</item>
+    </style>
+
+    <style name="AppTheme.Green.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryGreenLight</item>
+        <item name="android:colorPrimaryDark">@color/statusGreenLight</item>
+        <item name="android:colorAccent">@color/primaryGreenLight</item>
+        <item name="android:windowBackground">@color/bgLight</item>
+        <item name="android:colorBackground">@color/bgLight</item>
+        <item name="android:statusBarColor">@color/statusGreenLight</item>
+        <item name="android:navigationBarColor">@color/bgLight</item>
+        <item name="android:textColorPrimary">@color/textLight</item>
+        <item name="android:textColorSecondary">@color/textSubLight</item>
+
+        <item name="tlPrimary">@color/primaryGreenLight</item>
+        <item name="tlBg">@color/bgLight</item>
+        <item name="tlSurface">@color/surfaceLight</item>
+        <item name="tlChipBg">@color/chipBgLight</item>
+        <item name="tlText">@color/textLight</item>
+        <item name="tlTextSub">@color/textSubLight</item>
+        <item name="tlDivider">@color/dividerLight</item>
+        <item name="tlGreen">@color/greenLight</item>
+        <item name="tlGreenBg">@color/greenBgLight</item>
+        <item name="tlRed">@color/redLight</item>
+        <item name="tlRedBg">@color/redBgLight</item>
+        <item name="tlOrange">@color/orangeLight</item>
+        <item name="tlOrangeBg">@color/orangeBgLight</item>
+        <item name="tlPrimaryBg">@color/primaryGreenBgLight</item>
+        <item name="tlStroke">@color/strokeLight</item>
+        <item name="tlOnPrimary">@color/white</item>
+    </style>
+
+    <style name="AppTheme.Green.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryGreenDark</item>
+        <item name="android:colorPrimaryDark">@color/statusGreenDark</item>
+        <item name="android:colorAccent">@color/primaryGreenDark</item>
+        <item name="android:windowBackground">@color/bgDark</item>
+        <item name="android:colorBackground">@color/bgDark</item>
+        <item name="android:statusBarColor">@color/statusGreenDark</item>
+        <item name="android:navigationBarColor">@color/bgDark</item>
+        <item name="android:textColorPrimary">@color/textDark</item>
+        <item name="android:textColorSecondary">@color/textSubDark</item>
+
+        <item name="tlPrimary">@color/primaryGreenDark</item>
+        <item name="tlBg">@color/bgDark</item>
+        <item name="tlSurface">@color/surfaceDark</item>
+        <item name="tlChipBg">@color/chipBgDark</item>
+        <item name="tlText">@color/textDark</item>
+        <item name="tlTextSub">@color/textSubDark</item>
+        <item name="tlDivider">@color/dividerDark</item>
+        <item name="tlGreen">@color/greenDark</item>
+        <item name="tlGreenBg">@color/greenBgDark</item>
+        <item name="tlRed">@color/redDark</item>
+        <item name="tlRedBg">@color/redBgDark</item>
+        <item name="tlOrange">@color/orangeDark</item>
+        <item name="tlOrangeBg">@color/orangeBgDark</item>
+        <item name="tlPrimaryBg">@color/primaryGreenBgDark</item>
+        <item name="tlStroke">@color/strokeDark</item>
+        <item name="tlOnPrimary">#0E1116</item>
+    </style>
+
+    <style name="AppTheme.Orange.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryOrangeLight</item>
+        <item name="android:colorPrimaryDark">@color/statusOrangeLight</item>
+        <item name="android:colorAccent">@color/primaryOrangeLight</item>
+        <item name="android:windowBackground">@color/bgLight</item>
+        <item name="android:colorBackground">@color/bgLight</item>
+        <item name="android:statusBarColor">@color/statusOrangeLight</item>
+        <item name="android:navigationBarColor">@color/bgLight</item>
+        <item name="android:textColorPrimary">@color/textLight</item>
+        <item name="android:textColorSecondary">@color/textSubLight</item>
+
+        <item name="tlPrimary">@color/primaryOrangeLight</item>
+        <item name="tlBg">@color/bgLight</item>
+        <item name="tlSurface">@color/surfaceLight</item>
+        <item name="tlChipBg">@color/chipBgLight</item>
+        <item name="tlText">@color/textLight</item>
+        <item name="tlTextSub">@color/textSubLight</item>
+        <item name="tlDivider">@color/dividerLight</item>
+        <item name="tlGreen">@color/greenLight</item>
+        <item name="tlGreenBg">@color/greenBgLight</item>
+        <item name="tlRed">@color/redLight</item>
+        <item name="tlRedBg">@color/redBgLight</item>
+        <item name="tlOrange">@color/orangeLight</item>
+        <item name="tlOrangeBg">@color/orangeBgLight</item>
+        <item name="tlPrimaryBg">@color/primaryOrangeBgLight</item>
+        <item name="tlStroke">@color/strokeLight</item>
+        <item name="tlOnPrimary">@color/white</item>
+    </style>
+
+    <style name="AppTheme.Orange.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryOrangeDark</item>
+        <item name="android:colorPrimaryDark">@color/statusOrangeDark</item>
+        <item name="android:colorAccent">@color/primaryOrangeDark</item>
+        <item name="android:windowBackground">@color/bgDark</item>
+        <item name="android:colorBackground">@color/bgDark</item>
+        <item name="android:statusBarColor">@color/statusOrangeDark</item>
+        <item name="android:navigationBarColor">@color/bgDark</item>
+        <item name="android:textColorPrimary">@color/textDark</item>
+        <item name="android:textColorSecondary">@color/textSubDark</item>
+
+        <item name="tlPrimary">@color/primaryOrangeDark</item>
+        <item name="tlBg">@color/bgDark</item>
+        <item name="tlSurface">@color/surfaceDark</item>
+        <item name="tlChipBg">@color/chipBgDark</item>
+        <item name="tlText">@color/textDark</item>
+        <item name="tlTextSub">@color/textSubDark</item>
+        <item name="tlDivider">@color/dividerDark</item>
+        <item name="tlGreen">@color/greenDark</item>
+        <item name="tlGreenBg">@color/greenBgDark</item>
+        <item name="tlRed">@color/redDark</item>
+        <item name="tlRedBg">@color/redBgDark</item>
+        <item name="tlOrange">@color/orangeDark</item>
+        <item name="tlOrangeBg">@color/orangeBgDark</item>
+        <item name="tlPrimaryBg">@color/primaryOrangeBgDark</item>
+        <item name="tlStroke">@color/strokeDark</item>
+        <item name="tlOnPrimary">#0E1116</item>
+    </style>
+
+    <style name="AppTheme.Purple.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryPurpleLight</item>
+        <item name="android:colorPrimaryDark">@color/statusPurpleLight</item>
+        <item name="android:colorAccent">@color/primaryPurpleLight</item>
+        <item name="android:windowBackground">@color/bgLight</item>
+        <item name="android:colorBackground">@color/bgLight</item>
+        <item name="android:statusBarColor">@color/statusPurpleLight</item>
+        <item name="android:navigationBarColor">@color/bgLight</item>
+        <item name="android:textColorPrimary">@color/textLight</item>
+        <item name="android:textColorSecondary">@color/textSubLight</item>
+
+        <item name="tlPrimary">@color/primaryPurpleLight</item>
+        <item name="tlBg">@color/bgLight</item>
+        <item name="tlSurface">@color/surfaceLight</item>
+        <item name="tlChipBg">@color/chipBgLight</item>
+        <item name="tlText">@color/textLight</item>
+        <item name="tlTextSub">@color/textSubLight</item>
+        <item name="tlDivider">@color/dividerLight</item>
+        <item name="tlGreen">@color/greenLight</item>
+        <item name="tlGreenBg">@color/greenBgLight</item>
+        <item name="tlRed">@color/redLight</item>
+        <item name="tlRedBg">@color/redBgLight</item>
+        <item name="tlOrange">@color/orangeLight</item>
+        <item name="tlOrangeBg">@color/orangeBgLight</item>
+        <item name="tlPrimaryBg">@color/primaryPurpleBgLight</item>
+        <item name="tlStroke">@color/strokeLight</item>
+        <item name="tlOnPrimary">@color/white</item>
+    </style>
+
+    <style name="AppTheme.Purple.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryPurpleDark</item>
+        <item name="android:colorPrimaryDark">@color/statusPurpleDark</item>
+        <item name="android:colorAccent">@color/primaryPurpleDark</item>
+        <item name="android:windowBackground">@color/bgDark</item>
+        <item name="android:colorBackground">@color/bgDark</item>
+        <item name="android:statusBarColor">@color/statusPurpleDark</item>
+        <item name="android:navigationBarColor">@color/bgDark</item>
+        <item name="android:textColorPrimary">@color/textDark</item>
+        <item name="android:textColorSecondary">@color/textSubDark</item>
+
+        <item name="tlPrimary">@color/primaryPurpleDark</item>
+        <item name="tlBg">@color/bgDark</item>
+        <item name="tlSurface">@color/surfaceDark</item>
+        <item name="tlChipBg">@color/chipBgDark</item>
+        <item name="tlText">@color/textDark</item>
+        <item name="tlTextSub">@color/textSubDark</item>
+        <item name="tlDivider">@color/dividerDark</item>
+        <item name="tlGreen">@color/greenDark</item>
+        <item name="tlGreenBg">@color/greenBgDark</item>
+        <item name="tlRed">@color/redDark</item>
+        <item name="tlRedBg">@color/redBgDark</item>
+        <item name="tlOrange">@color/orangeDark</item>
+        <item name="tlOrangeBg">@color/orangeBgDark</item>
+        <item name="tlPrimaryBg">@color/primaryPurpleBgDark</item>
+        <item name="tlStroke">@color/strokeDark</item>
+        <item name="tlOnPrimary">#0E1116</item>
+    </style>
+
+    <!-- ================= 纯黑（AMOLED）主题：5 配色 × 纯黑 ================= -->
+
+    <style name="AppTheme.Black" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryDark</item>
+        <item name="android:colorPrimaryDark">@color/statusBarDark</item>
+        <item name="android:colorAccent">@color/primaryDark</item>
+        <item name="android:windowBackground">@color/blackBg</item>
+        <item name="android:colorBackground">@color/blackBg</item>
+        <item name="android:statusBarColor">@color/statusBarDark</item>
+        <item name="android:navigationBarColor">@color/blackBg</item>
+        <item name="android:textColorPrimary">@color/blackText</item>
+        <item name="android:textColorSecondary">@color/blackTextSub</item>
+
+        <item name="tlPrimary">@color/primaryDark</item>
+        <item name="tlBg">@color/blackBg</item>
+        <item name="tlSurface">@color/blackSurface</item>
+        <item name="tlChipBg">@color/blackChipBg</item>
+        <item name="tlText">@color/blackText</item>
+        <item name="tlTextSub">@color/blackTextSub</item>
+        <item name="tlDivider">@color/blackDivider</item>
+        <item name="tlGreen">@color/greenDark</item>
+        <item name="tlGreenBg">@color/greenBgDark</item>
+        <item name="tlRed">@color/redDark</item>
+        <item name="tlRedBg">@color/redBgDark</item>
+        <item name="tlOrange">@color/orangeDark</item>
+        <item name="tlOrangeBg">@color/orangeBgDark</item>
+        <item name="tlPrimaryBg">@color/primaryBgDark</item>
+        <item name="tlStroke">@color/blackStroke</item>
+        <item name="tlOnPrimary">#0A0A0A</item>
+    </style>
+
+    <style name="AppTheme.Red.Black" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryRedDark</item>
+        <item name="android:colorPrimaryDark">@color/statusRedDark</item>
+        <item name="android:colorAccent">@color/primaryRedDark</item>
+        <item name="android:windowBackground">@color/blackBg</item>
+        <item name="android:colorBackground">@color/blackBg</item>
+        <item name="android:statusBarColor">@color/statusRedDark</item>
+        <item name="android:navigationBarColor">@color/blackBg</item>
+        <item name="android:textColorPrimary">@color/blackText</item>
+        <item name="android:textColorSecondary">@color/blackTextSub</item>
+
+        <item name="tlPrimary">@color/primaryRedDark</item>
+        <item name="tlBg">@color/blackBg</item>
+        <item name="tlSurface">@color/blackSurface</item>
+        <item name="tlChipBg">@color/blackChipBg</item>
+        <item name="tlText">@color/blackText</item>
+        <item name="tlTextSub">@color/blackTextSub</item>
+        <item name="tlDivider">@color/blackDivider</item>
+        <item name="tlGreen">@color/greenDark</item>
+        <item name="tlGreenBg">@color/greenBgDark</item>
+        <item name="tlRed">@color/redDark</item>
+        <item name="tlRedBg">@color/redBgDark</item>
+        <item name="tlOrange">@color/orangeDark</item>
+        <item name="tlOrangeBg">@color/orangeBgDark</item>
+        <item name="tlPrimaryBg">@color/primaryRedBgDark</item>
+        <item name="tlStroke">@color/blackStroke</item>
+        <item name="tlOnPrimary">#0A0A0A</item>
+    </style>
+
+    <style name="AppTheme.Green.Black" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryGreenDark</item>
+        <item name="android:colorPrimaryDark">@color/statusGreenDark</item>
+        <item name="android:colorAccent">@color/primaryGreenDark</item>
+        <item name="android:windowBackground">@color/blackBg</item>
+        <item name="android:colorBackground">@color/blackBg</item>
+        <item name="android:statusBarColor">@color/statusGreenDark</item>
+        <item name="android:navigationBarColor">@color/blackBg</item>
+        <item name="android:textColorPrimary">@color/blackText</item>
+        <item name="android:textColorSecondary">@color/blackTextSub</item>
+
+        <item name="tlPrimary">@color/primaryGreenDark</item>
+        <item name="tlBg">@color/blackBg</item>
+        <item name="tlSurface">@color/blackSurface</item>
+        <item name="tlChipBg">@color/blackChipBg</item>
+        <item name="tlText">@color/blackText</item>
+        <item name="tlTextSub">@color/blackTextSub</item>
+        <item name="tlDivider">@color/blackDivider</item>
+        <item name="tlGreen">@color/greenDark</item>
+        <item name="tlGreenBg">@color/greenBgDark</item>
+        <item name="tlRed">@color/redDark</item>
+        <item name="tlRedBg">@color/redBgDark</item>
+        <item name="tlOrange">@color/orangeDark</item>
+        <item name="tlOrangeBg">@color/orangeBgDark</item>
+        <item name="tlPrimaryBg">@color/primaryGreenBgDark</item>
+        <item name="tlStroke">@color/blackStroke</item>
+        <item name="tlOnPrimary">#0A0A0A</item>
+    </style>
+
+    <style name="AppTheme.Orange.Black" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryOrangeDark</item>
+        <item name="android:colorPrimaryDark">@color/statusOrangeDark</item>
+        <item name="android:colorAccent">@color/primaryOrangeDark</item>
+        <item name="android:windowBackground">@color/blackBg</item>
+        <item name="android:colorBackground">@color/blackBg</item>
+        <item name="android:statusBarColor">@color/statusOrangeDark</item>
+        <item name="android:navigationBarColor">@color/blackBg</item>
+        <item name="android:textColorPrimary">@color/blackText</item>
+        <item name="android:textColorSecondary">@color/blackTextSub</item>
+
+        <item name="tlPrimary">@color/primaryOrangeDark</item>
+        <item name="tlBg">@color/blackBg</item>
+        <item name="tlSurface">@color/blackSurface</item>
+        <item name="tlChipBg">@color/blackChipBg</item>
+        <item name="tlText">@color/blackText</item>
+        <item name="tlTextSub">@color/blackTextSub</item>
+        <item name="tlDivider">@color/blackDivider</item>
+        <item name="tlGreen">@color/greenDark</item>
+        <item name="tlGreenBg">@color/greenBgDark</item>
+        <item name="tlRed">@color/redDark</item>
+        <item name="tlRedBg">@color/redBgDark</item>
+        <item name="tlOrange">@color/orangeDark</item>
+        <item name="tlOrangeBg">@color/orangeBgDark</item>
+        <item name="tlPrimaryBg">@color/primaryOrangeBgDark</item>
+        <item name="tlStroke">@color/blackStroke</item>
+        <item name="tlOnPrimary">#0A0A0A</item>
+    </style>
+
+    <style name="AppTheme.Purple.Black" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primaryPurpleDark</item>
+        <item name="android:colorPrimaryDark">@color/statusPurpleDark</item>
+        <item name="android:colorAccent">@color/primaryPurpleDark</item>
+        <item name="android:windowBackground">@color/blackBg</item>
+        <item name="android:colorBackground">@color/blackBg</item>
+        <item name="android:statusBarColor">@color/statusPurpleDark</item>
+        <item name="android:navigationBarColor">@color/blackBg</item>
+        <item name="android:textColorPrimary">@color/blackText</item>
+        <item name="android:textColorSecondary">@color/blackTextSub</item>
+
+        <item name="tlPrimary">@color/primaryPurpleDark</item>
+        <item name="tlBg">@color/blackBg</item>
+        <item name="tlSurface">@color/blackSurface</item>
+        <item name="tlChipBg">@color/blackChipBg</item>
+        <item name="tlText">@color/blackText</item>
+        <item name="tlTextSub">@color/blackTextSub</item>
+        <item name="tlDivider">@color/blackDivider</item>
+        <item name="tlGreen">@color/greenDark</item>
+        <item name="tlGreenBg">@color/greenBgDark</item>
+        <item name="tlRed">@color/redDark</item>
+        <item name="tlRedBg">@color/redBgDark</item>
+        <item name="tlOrange">@color/orangeDark</item>
+        <item name="tlOrangeBg">@color/orangeBgDark</item>
+        <item name="tlPrimaryBg">@color/primaryPurpleBgDark</item>
+        <item name="tlStroke">@color/blackStroke</item>
+        <item name="tlOnPrimary">#0A0A0A</item>
+    </style>
+
+</resources>

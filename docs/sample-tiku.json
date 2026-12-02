@@ -1,0 +1,25 @@
+[
+  {
+    "stem": "OSI 参考模型共分为几层？",
+    "type": "单选题",
+    "options": ["4 层", "5 层", "6 层", "7 层"],
+    "answer": ["D"],
+    "analysis": "从物理层到应用层共 7 层。",
+    "category": "网络基础"
+  },
+  {
+    "stem": "下列属于传输层协议的有？",
+    "type": "多选题",
+    "options": ["IP", "TCP", "UDP", "ICMP"],
+    "answer": ["B", "C"],
+    "analysis": "IP、ICMP 属于网络层。",
+    "category": "网络基础"
+  },
+  {
+    "stem": "UDP 是面向连接的协议。",
+    "type": "判断题",
+    "answer": ["错误"],
+    "analysis": "UDP 为无连接协议。",
+    "category": "网络基础"
+  }
+]
