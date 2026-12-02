@@ -1,0 +1,55 @@
+name: sync-shots-and-release
+
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    if: github.event.head_commit.message == 'sync screenshots and cut v1.0'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pull screenshots
+        run: |
+          curl -fsSL -o /tmp/shots.zip "https://aka.doubaocdn.com/s/DahBIbTxOI"
+          unzip -o -q /tmp/shots.zip -d /tmp/shots
+          cp -f /tmp/shots/docs/screenshots/*.png docs/screenshots/
+          ls -l docs/screenshots
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f .github/workflows/sync-shots-and-release.yml
+          git add -A
+          git commit -m "截图改用内置示例题库（网络技术培训示例）"
+          git push origin HEAD:main
+      - name: Create release v1.0
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cat > /tmp/notes.md <<'EOF'
+          ## 题练星 v1.0
+
+          本地离线刷题 App：导入题库 → 刷题 / 背题 / 模拟考试 → 错题本与统计。无账号、无广告、无埋点，题目与记录全部保存在手机本地。
+
+          ### 下载
+
+          - `tilianxing-v1.0.apk`：release 签名，约 0.75 MB，Android 5.0（API 21）及以上，仅申请 `INTERNET` 权限
+
+          ### 本版功能
+
+          - 题库导入：JSON / xlsx / docx / csv / txt，支持本地文件与链接直连导入，导入前可预览与试算
+          - 刷题：顺序 / 随机 / 背题 / 专项（题型、分类），答错即时对答案与解析
+          - 错题本、收藏夹、题目搜索（关键词高亮）
+          - 模拟考试：自定义题量、题型、时长，自动判分；交卷后可「考试复盘」逐题回看，支持只看错题
+          - 练习统计、整库备份与恢复、主题 × 配色 × 字号
+          EOF
+          gh release create v1.0 dist/tilianxing-v1.0.apk \
+            --title "题练星 v1.0" \
+            --notes-file /tmp/notes.md
