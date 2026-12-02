@@ -9,27 +9,33 @@ permissions:
 
 jobs:
   run:
-    if: github.event.head_commit.message == 'sync screenshots and cut v1.0'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Guard
+        id: guard
+        run: |
+          if [ ! -f .github/workflows/sync-shots-and-release.yml ]; then echo "skip=1" >> $GITHUB_OUTPUT; fi
       - name: Pull screenshots
+        if: steps.guard.outputs.skip != '1'
         run: |
           curl -fsSL -o /tmp/shots.zip "https://aka.doubaocdn.com/s/DahBIbTxOI"
           unzip -o -q /tmp/shots.zip -d /tmp/shots
           cp -f /tmp/shots/docs/screenshots/*.png docs/screenshots/
-          ls -l docs/screenshots
+          stat -c '%n %s' docs/screenshots/*.png
       - name: Commit
+        if: steps.guard.outputs.skip != '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rm -f .github/workflows/sync-shots-and-release.yml
           git add -A
-          git commit -m "截图改用内置示例题库（网络技术培训示例）"
+          git commit -m "截图改用内置示例题库（网络技术培训示例）" || echo nothing-to-commit
           git push origin HEAD:main
       - name: Create release v1.0
+        if: steps.guard.outputs.skip != '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -50,6 +56,7 @@ jobs:
           - 模拟考试：自定义题量、题型、时长，自动判分；交卷后可「考试复盘」逐题回看，支持只看错题
           - 练习统计、整库备份与恢复、主题 × 配色 × 字号
           EOF
+          gh release view v1.0 >/dev/null 2>&1 || \
           gh release create v1.0 dist/tilianxing-v1.0.apk \
             --title "题练星 v1.0" \
             --notes-file /tmp/notes.md
