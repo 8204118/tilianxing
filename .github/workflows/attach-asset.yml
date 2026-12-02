@@ -1,0 +1,33 @@
+name: attach-asset
+
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Upload and verify asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload v1.0 dist/tilianxing-v1.0.apk --clobber
+          gh release view v1.0 --json assets -q '.assets[] | "\(.name) \(.size)"'
+          test -n "$(gh release view v1.0 --json assets -q '.assets[].name')"
+      - name: Self cleanup
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f .github/workflows/attach-asset.yml
+          git add -A
+          git commit -m "cleanup: 移除一次性工作流"
+          git push origin HEAD:main
